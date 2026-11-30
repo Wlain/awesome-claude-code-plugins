@@ -200,6 +200,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [session-tax](./plugins/session-tax)
 
 ### Audio & Media
+- [Kling AI](https://github.com/klingai-tech/claude-plugin) ([China](https://github.com/klingai-tech/claude-plugin-cn)) - Official Claude Code plugins for image and video generation, with OAuth MCP and bundled Skills; each region uses separate accounts, endpoints, and credits.
 - [bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill) - AI-powered video, audio & podcast summarization
 
 ### Design UX
