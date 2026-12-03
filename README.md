@@ -201,6 +201,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Audio & Media
 - [bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill) - AI-powered video, audio & podcast summarization
+- [kling-ai](https://github.com/klingai-tech/claude-plugin) - Official Kling AI plugin and OAuth 2.1 remote MCP server (`https://kling.ai/mcp/plugin`) for text-to-video, image-to-video, omni-reference video, image generation, and reusable Elements.
 
 ### Design UX
 - [brand-guardian](./plugins/brand-guardian)
